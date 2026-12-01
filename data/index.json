@@ -1,12 +1,12 @@
 {
- "built": "2026-11-25T07:32",
+ "built": "2026-12-01T01:18",
  "stores": [
   {
    "id": "aligro",
    "label": "Aligro",
    "file": "data/aligro.json",
-   "updated": "2026-11-23",
-   "count": 23228,
+   "updated": "2026-11-30",
+   "count": 23292,
    "static": false
   },
   {
@@ -21,32 +21,32 @@
    "id": "lidl",
    "label": "Lidl",
    "file": "data/lidl.json",
-   "updated": "2026-11-23",
-   "count": 3419,
+   "updated": "2026-11-30",
+   "count": 490,
    "static": false
   },
   {
    "id": "aldi",
    "label": "Aldi",
    "file": "data/aldi.json",
-   "updated": "2026-11-23",
-   "count": 2472,
+   "updated": "2026-11-30",
+   "count": 2539,
    "static": false
   },
   {
    "id": "prodega",
    "label": "Prodega",
    "file": "data/prodega.json",
-   "updated": "2026-11-23",
-   "count": 1767,
+   "updated": "2026-11-30",
+   "count": 1570,
    "static": false
   },
   {
    "id": "volg",
    "label": "Volg",
    "file": "data/volg.json",
-   "updated": "2026-11-23",
-   "count": 700,
+   "updated": "2026-11-30",
+   "count": 702,
    "static": false
   },
   {
@@ -61,8 +61,8 @@
    "id": "denner",
    "label": "Denner",
    "file": "data/denner.json",
-   "updated": "2026-11-23",
-   "count": 683,
+   "updated": "2026-12-01",
+   "count": 702,
    "static": false
   }
  ],
